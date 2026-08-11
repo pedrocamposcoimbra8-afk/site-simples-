@@ -1,0 +1,38 @@
+button {
+    background-color : #28a745;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-style: italic;
+    border: none;
+    cursor: pointer;
+}
+
+body {
+    background-color: #1e1e1e;
+    color: white;
+    width: 80% ;
+    margin:  0 auto;
+    text-align: center;
+}
+
+h1, h2 {
+    color: #28a745;
+}
+
+img {
+    width: 400px;
+    margin: 20px;
+}
+
+.secao-jogo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+ul {
+    list-style-position:inside;
+    padding: 0;
+}
